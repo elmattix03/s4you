@@ -1,0 +1,9 @@
+{
+  "id": "com.s4you.provider",
+  "version": "1.0.0",
+  "name": "s4you",
+  "description": "Plug-in s4you.",
+  "resources": ["stream"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt"]
+}
